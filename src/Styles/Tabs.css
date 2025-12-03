@@ -1,0 +1,44 @@
+.tabs-container {
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+.tabs-nav {
+  display: flex;
+  border-bottom: 1px solid #ccc;
+}
+
+.tab-button {
+  padding: 10px 20px;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  font-size: 16px;
+  transition: color 0.3s, border-bottom 0.3s;
+  /* Removes default margin bottom to align perfectly with the border */
+  margin-bottom: -1px; 
+}
+
+.tab-button:hover {
+  color: #007bff;
+}
+
+.tab-button.active {
+  color: #007bff;
+  border-bottom: 2px solid #007bff;
+  font-weight: bold;
+}
+
+.tab-content {
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-top: none;
+}
+
+.tab-panel {
+  display: none; /* Hide all tab panels by default */
+}
+
+.tab-panel.active {
+  display: block; /* Show only the active panel */
+}

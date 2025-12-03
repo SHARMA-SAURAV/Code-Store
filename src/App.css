@@ -1,0 +1,296 @@
+/* Global Styles */
+.app-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e8eef5 100%);
+}
+
+/* Centered Navigation */
+.center-navbar-wrapper {
+  max-width: 1200px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar {
+  padding: 0.75rem 0;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  color: #2c3e50 !important;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.brand-icon {
+  font-size: 1.5rem;
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+.nav-link {
+  color: #5a6c7d !important;
+  font-weight: 500;
+  margin: 0 0.5rem;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #0d6efd !important;
+}
+
+/* Ad Spaces */
+.ad-space-left,
+.ad-space-right {
+  padding: 2rem 0.5rem;
+}
+
+/* Main Content - CENTERED */
+.main-content {
+  padding: 2rem 1rem;
+  max-width: 700px !important;
+  margin: 0 auto !important;
+}
+
+/* Header Section */
+.header-section {
+  margin-bottom: 2rem;
+}
+
+.main-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 0;
+}
+
+/* Conversion Grid */
+.conversion-grid {
+  margin-bottom: 1.5rem;
+  max-width: 100%;
+}
+
+/* Conversion Category Cards */
+.conversion-category-card {
+  border: 2px solid #e9ecef;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.conversion-category-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.category-card-header {
+  background: linear-gradient(135deg, #0061d5 0%, purple 100%);
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  padding: 0.75rem;
+  border-bottom: none;
+}
+
+/* Conversion Options Buttons */
+.conversion-options {
+  padding: 0.5rem;
+  margin-right: 5px;
+}
+
+.conversion-options .btn {
+  font-size: 0.875rem;
+  padding: 0.5rem;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.conversion-options .btn:hover:not(:disabled) {
+  transform: translateX(3px);
+}
+
+/* Input Section Card */
+.input-section-card {
+  border: 2px solid #e9ecef;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.input-section-header {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #2c3e50;
+  text-align: center;
+  padding: 0.75rem;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.input-field {
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 2px solid #dee2e6;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.input-field:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.15);
+}
+
+/* Convert Button */
+.convert-btn {
+  padding: 0.75rem 3rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(13, 110, 253, 0.3);
+}
+
+.convert-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(13, 110, 253, 0.4);
+}
+
+/* Output Card */
+.output-card {
+  border: 2px solid #198754;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(25, 135, 84, 0.2);
+}
+
+.output-card-header {
+  background: linear-gradient(135deg, #198754 0%, #20c997 100%);
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  padding: 0.75rem;
+  border-bottom: none;
+}
+
+.output-display {
+  background-color: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  text-align: center;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.output-display code {
+  color: #198754;
+  font-family: 'Courier New', monospace;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+/* Empty State */
+.empty-state {
+  padding: 4rem 1rem;
+}
+
+.empty-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  opacity: 0.3;
+}
+
+.empty-text {
+  font-size: 1.25rem;
+  color: #6c757d;
+  font-weight: 500;
+}
+
+/* Alerts */
+.alert {
+  border-radius: 8px;
+  border: none;
+}
+
+.alert-warning {
+  background-color: #fff3cd;
+  border-left: 4px solid #ffc107;
+}
+
+.alert-danger {
+  background-color: #f8d7da;
+  border-left: 4px solid #dc3545;
+}
+
+/* Form Labels */
+.form-label {
+  font-size: 0.95rem;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 991px) {
+  .ad-space-left,
+  .ad-space-right {
+    display: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-title {
+    font-size: 1.75rem;
+  }
+  
+  .main-content {
+    padding: 1.5rem 1rem;
+    max-width: 100% !important;
+  }
+  
+  .category-card-header {
+    font-size: 0.9rem;
+  }
+  
+  .conversion-options .btn {
+    font-size: 0.8rem;
+  }
+  
+  .center-navbar-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .navbar-collapse {
+    text-align: center;
+  }
+}
+
+/* Desktop specific centering */
+@media (min-width: 992px) {
+  .main-content {
+    max-width: 650px !important;
+  }
+}
+
+@media (min-width: 1200px) {
+  .main-content {
+    max-width: 700px !important;
+  }
+}
+
+/* Smooth Animations */
+.card {
+  transition: all 0.3s ease;
+}
+
+/* Shadow Utilities */
+.shadow-sm {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08) !important;
+}
+
+.shadow-lg {
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+}
